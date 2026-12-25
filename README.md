@@ -1,4 +1,4 @@
-[🇹🇷 Türkçe](#türkçe) | [🇬🇧 English](#english)
+[🇹🇷 Türkçe](#türkçe) |
 
 ---
 
