@@ -1,4 +1,4 @@
-[🇹🇷 Türkçe](#türkçe) |
+[English](README_EN.md)|
 
 ---
 
